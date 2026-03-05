@@ -1,0 +1,75 @@
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial;
+background:linear-gradient(135deg,#9ec5e8,#4a00e0);
+}
+
+.container{
+background:rgba(255,255,255,0.3);
+padding:40px;
+border-radius:30px;
+backdrop-filter:blur(15px);
+text-align:center;
+width:380px;
+}
+
+h1{
+color:#6a3fa0;
+margin-bottom:30px;
+font-family: Bungee;
+}
+
+.numbers{
+display:flex;
+justify-content:center;
+gap:15px;
+margin-bottom:35px;
+}
+
+.box{
+width:65px;
+height:75px;
+background:#eee;
+border-radius:18px;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:32px;
+font-weight:bold;
+color:navy;
+box-shadow:0 8px 15px rgba(0,0,0,0.2);
+}
+
+button{
+width:100%;
+padding:18px;
+border:none;
+border-radius:40px;
+font-size:20px;
+font-weight:bold;
+cursor:pointer;
+color:white;
+background:linear-gradient(90deg,#667eea,#764ba2);
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+transition:0.2s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+@font-face {
+    font-family: 'Blazed';
+    src: url(../FONT/Blazed.ttf);
+}
+@font-face {
+    font-family: 'Bungee';
+    src: url('../FONT/BungeeSpice-Regular.ttf');
+}
+@font-face {
+    font-family: 'Facon';
+    src: url(../FONT/Facon.ttf);
+}
